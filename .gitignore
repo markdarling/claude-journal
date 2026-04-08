@@ -1,0 +1,6 @@
+# Journal entries are personal — not tracked in the upstream repo
+entries/
+patterns.md
+
+# OS files
+.DS_Store
